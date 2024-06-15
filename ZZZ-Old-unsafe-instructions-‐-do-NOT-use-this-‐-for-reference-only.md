@@ -9,7 +9,7 @@ Instead, simply create 1 virtual host just for port 80, not a second one with 44
 
 You shouldn't even still be reading this!
 
-### Bad instructions for creating hosts 
+### Bad instructions for creating virtual hosts on Apache 
 In Apache, there will be a default host and a virtual host. You'll need to add 2 virtual hosts for each domain name - 1 virtual host at port 80 for http connections and another at 443 for https connections. So 2 domains = 4 virtual hosts on Apache.
 
 Delete the existing virtual host at port 80, if it lets you do that, and create a new virtual host. If not, go to edit it.
